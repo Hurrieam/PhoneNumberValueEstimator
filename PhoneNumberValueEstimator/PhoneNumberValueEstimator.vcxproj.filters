@@ -15,12 +15,53 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Cache.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <None Include="Carriers.inc">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="Cities.inc">
+      <Filter>头文件</Filter>
+    </None>
+    <ClInclude Include="Estimator.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Online.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <None Include="Regions.inc">
+      <Filter>头文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Cache.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Estimator.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Location.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Online.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="WinMain.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <None Include="..\LICENSE-libphonenumber.txt">
+      <Filter>资源文件</Filter>
+    </None>
     <None Include="..\README.md">
+      <Filter>资源文件</Filter>
+    </None>
+    <ResourceCompile Include="Data.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+    <None Include="Locations.bin">
       <Filter>资源文件</Filter>
     </None>
   </ItemGroup>

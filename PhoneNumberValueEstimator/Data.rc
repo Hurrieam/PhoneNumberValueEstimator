@@ -1,0 +1,17 @@
+#include <windows.h>
+#pragma code_page(65001)
+// Mobile prefixes derived from resources/geocoding/zh/86.txt
+// Copyright (C) 2011 The Libphonenumber Authors, Apache-2.0
+101 RCDATA "Locations.bin"
+102 RCDATA "..\\LICENSE-libphonenumber.txt"
+
+103 DIALOGEX 0, 0, 355, 248
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_POPUP
+CAPTION "第三方许可"
+FONT 9, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "Google libphonenumber · 号码规则和号段数据经筛选、转换后内置", -1, 9, 7, 338, 13
+    LTEXT "Copyright (C) 2009, 2011, 2016 The Libphonenumber Authors", -1, 9, 21, 338, 13
+    EDITTEXT 104, 9, 37, 337, 181, ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON "关闭", IDOK, 290, 225, 56, 16
+END

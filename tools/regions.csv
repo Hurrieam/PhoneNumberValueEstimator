@@ -1,0 +1,41 @@
+CN,中国 (China),1.0,￥
+HK,中国香港 (Hong Kong),1.5,HK$
+MO,中国澳门 (Macao),1.5,MOP$
+TW,中国台湾 (Taiwan),1.3,NT$
+JP,日本 (Japan),1.8,¥
+KR,韩国 (South Korea),1.6,₩
+SG,新加坡 (Singapore),2.0,S$
+MY,马来西亚 (Malaysia),1.1,RM
+TH,泰国 (Thailand),1.0,฿
+VN,越南 (Vietnam),0.9,₫
+PH,菲律宾 (Philippines),0.9,₱
+ID,印度尼西亚 (Indonesia),0.9,Rp
+IN,印度 (India),0.8,₹
+PK,巴基斯坦 (Pakistan),0.7,₨
+AE,阿联酋 (UAE),2.5,AED
+SA,沙特阿拉伯 (Saudi Arabia),1.8,SR
+TR,土耳其 (Turkey),1.2,₺
+IL,以色列 (Israel),1.7,₪
+US,美国 (USA),1.5,$
+CA,加拿大 (Canada),1.5,C$
+MX,墨西哥 (Mexico),1.0,$
+GB,英国 (UK),2.0,£
+DE,德国 (Germany),2.2,€
+FR,法国 (France),2.0,€
+RU,俄罗斯 (Russia),1.1,₽
+IT,意大利 (Italy),1.7,€
+ES,西班牙 (Spain),1.6,€
+NL,荷兰 (Netherlands),1.9,€
+CH,瑞士 (Switzerland),2.5,CHF
+SE,瑞典 (Sweden),1.8,kr
+PL,波兰 (Poland),1.2,zł
+AU,澳大利亚 (Australia),2.0,A$
+NZ,新西兰 (New Zealand),1.8,NZ$
+BR,巴西 (Brazil),1.1,R$
+AR,阿根廷 (Argentina),1.0,$
+CO,哥伦比亚 (Colombia),0.9,$
+CL,智利 (Chile),1.2,$
+ZA,南非 (South Africa),1.2,R
+EG,埃及 (Egypt),1.0,E£
+NG,尼日利亚 (Nigeria),0.8,₦
+KE,肯尼亚 (Kenya),0.9,KSh
